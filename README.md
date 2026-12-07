@@ -1,13 +1,13 @@
 <a href="https://t.me/abobaid">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <img src="assets/hero-light.svg" width="100%" alt="Даниил, fullstack-разработчик. PWA для сотрудников компании, от требований до релиза, Next.js + NestJS. Сейчас: разработка с ИИ, MCP, OpenSpec. Мой Telegram: @abobaid" />
+  <img src="assets/hero-light.svg" width="100%" alt="Даниил, fullstack-разработчик. Изучаю, как работать с ИИ-агентами. Настраиваю Harness: правила, инструменты и проверки для агентов. Мой Telegram: @abobaid" />
 </picture>
 </a>
 
 ## Обо мне
 
-Fullstack-разработчик. Сейчас делаю внутреннее PWA-приложение для сотрудников компании: фронт на Next.js, бэк на NestJS. Задачи беру целиком: обсуждаю требования, пишу интерфейс и API, довожу до релиза.
+Я fullstack-разработчик. Люблю программировать и решать задачи бизнеса. Мне нравится разбираться, как люди работают, и находить, что можно упростить с помощью кода.
 
 ## Чем занимаюсь
 
